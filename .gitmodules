@@ -1,5 +1,14 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/luhann/luhann.r-universe.dev
 	branch = HEAD
+[submodule "codasim"]
+	path = codasim
+	url = https://github.com/luhann/codasim
+[submodule "lumisc"]
+	path = lumisc
+	url = https://github.com/luhann/lumisc
+[submodule "nparACT"]
+	path = nparACT
+	url = https://github.com/luhann/nparACT
+	branch = c-engine
